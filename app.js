@@ -6,7 +6,6 @@ const path = require("path");
 const ownersRouter = require("./routes/ownerRouter");
 const productRouter = require("./routes/productsRouter");
 const usersRouter = require("./routes/usersRouter");
-
 const db = require("./config/mongoose-connection");
 
 app.use(express.json());
